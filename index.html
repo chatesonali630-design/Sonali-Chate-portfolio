@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sonali Chate | Advanced Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{
+  background: linear-gradient(135deg,#667eea,#764ba2);
+  color:white;
+}
+nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 50px;background:rgba(0,0,0,0.3);
+  position:fixed;width:100%;top:0;z-index:1000;
+  backdrop-filter:blur(10px);
+}
+.profile-circle{
+  width:50px;height:50px;border-radius:50%;overflow:hidden;border:2px solid #ffdd57;
+}
+.profile-circle img{width:100%;height:100%;object-fit:cover}
+nav ul{display:flex;gap:20px;list-style:none}
+nav ul li a{color:white;text-decoration:none}
+section{
+  min-height:100vh;
+  padding:120px 50px 50px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.hero{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+}
+.hero-text h2{font-size:42px}
+.hero-text span{color:#ffdd57}
+.btn{
+  padding:12px 25px;border:none;border-radius:25px;
+  background:#ffdd57;color:black;margin-top:20px;cursor:pointer;
+}
+.card-container{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;margin-top:30px;
+}
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:25px;border-radius:20px;
+  backdrop-filter:blur(15px);
+}
+.skills span{
+  display:inline-block;background:#ffdd57;color:black;
+  padding:10px 18px;margin:8px;border-radius:20px;
+}
+.fade{opacity:0;transform:translateY(40px);transition:1s}
+.show{opacity:1;transform:translateY(0)}
+footer{text-align:center;padding:20px;background:rgba(0,0,0,0.3)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="profile-circle">
+    <img src="sonali.jpeg" alt="profile">
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home" class="hero fade">
+  <div class="profile-circle" style="width:120px;height:120px;margin-bottom:20px">
+    <img src="sonali.jpeg" alt="profile">
+  </div>
+  <div class="hero-text">
+    <h2>Hello, I'm <span>Sonali Chate</span></h2>
+    <p>I am a passionate Web Developer and AI Enthusiast. I specialize in creating modern, responsive, and interactive websites using the latest technologies.</p>
+    <p>I love solving real-world problems through innovative digital solutions and continuously improving my skills.</p>
+    <button class="btn">Download Resume</button>
+  </div>
+</section>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <p>I am currently pursuing my college education and have a strong interest in Artificial Intelligence, Web Development, and Software Engineering.</p>
+  <p>I have worked on multiple projects that demonstrate my ability to design, develop, and deploy applications effectively.</p>
+  <p>My strengths include problem-solving, creativity, and the ability to learn quickly. I enjoy working on both individual and team projects.</p>
+  <p>My goal is to become a skilled developer and contribute to innovative technologies that can impact society positively.</p>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>construction site</h3>
+      <p>A web application for managing and tracking construction projects.</p>
+      <p>Technologies Used: Python, NLP, Machine Learning</p>
+    </div>
+    <div class="card">
+      <h3>Advanced Portfolio</h3>
+      <p>Created a responsive and animated portfolio website with modern UI design.</p>
+      <p>Technologies Used: HTML, CSS, JavaScript</p>
+    </div>
+    <div class="card">
+      <h3>Chatbot System</h3>
+      <p>Designed an AI chatbot capable of answering user queries and providing assistance.</p>
+      <p>Technologies Used: Python, AI Concepts</p>
+    </div>
+    <div class="card">
+      <h3>College Event Notifier</h3>
+      <p>Built a system to notify students about important college events and updates.</p>
+      <p>Technologies Used: Web Development</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <p>I have developed a diverse set of skills that help me in building efficient and scalable applications.</p>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>Machine Learning</span>
+    <span>AI Development</span>
+  </div>
+  <p>I am continuously learning new technologies and improving my existing skills to stay competitive in the tech industry.</p>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <p>If you would like to connect with me, feel free to reach out through the following details:</p>
+  <p>Email: chatesonali630@gmail.com</p>
+  <p>Phone: 7972907949</p>
+  <p>Location: India</p>
+  <p>I am open to internships, collaborations, and learning opportunities.</p>
+</section>
+
+<footer>
+  <p>© 2026 Sonali Chate | All Rights Reserved</p>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+window.addEventListener('scroll', () => {
+  faders.forEach(el => {
+    const rect = el.getBoundingClientRect().top;
+    if(rect < window.innerHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
